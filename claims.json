@@ -1,0 +1,113 @@
+{
+  "_doc": "Every number on the profile README comes from here. Each `evidence` string must appear verbatim in the named repo's README.md on main; `node scripts/claims.mjs check` enforces it. Edit this file, then run `node scripts/claims.mjs render`.",
+  "groups": [
+    {
+      "title": "Evaluation that catches what accuracy hides",
+      "claims": [
+        {
+          "repo": "When-the-Model-Says-Holup",
+          "name": "Holup",
+          "finding": "On a 40-task commit / abstain / escalate benchmark, the top model's 75% ties a rule that never looks at the evidence, and it picks the same action as that rule on all 40 tasks. Balanced accuracy exposes it.",
+          "evidence": ["75% accuracy without weighing any evidence", "the same action as that rule on all 40 tasks"],
+          "demo": "https://siddhantdamre.github.io/When-the-Model-Says-Holup/"
+        },
+        {
+          "repo": "MetaCog-Triage",
+          "name": "MetaCog-Triage",
+          "finding": "A calibration report card separating \"never bluffs\" from \"is calibrated\". Qwen2.5-1.5B scores 35 points higher on standard tasks than on controls, so its accuracy leans on surface vocabulary.",
+          "evidence": ["| Qwen2.5-1.5B | 60% (53–67) | 54% | +35 pts |", "standard − control gap"]
+        },
+        {
+          "repo": "lunarland",
+          "name": "lunarland",
+          "finding": "All 10 DQN seeds print \"solved\"; only 6 of 10 saved checkpoints average 200 on fresh episodes, and 12.7% of episodes hover until timeout instead of landing.",
+          "evidence": ["10 / 10, at training episodes", "**6 / 10**", "**12.7%**"]
+        },
+        {
+          "repo": "Net.AI",
+          "name": "Net.AI",
+          "finding": "The repo's own per-packet features catch 0% of port scans, exfiltration and DNS tunnels at 764 false alarms an hour. Per-host features with a per-feature tail detector catch 90–100%.",
+          "evidence": ["**0%** (0.27)", "**764**", "**90%** (0.94)"],
+          "demo": "https://siddhantdamre.github.io/Net.AI/"
+        },
+        {
+          "repo": "sketchAI",
+          "name": "sketchAI",
+          "finding": "The original spell-correction step rewrote 32 of 144 appearance words (goatee→gate, hijab→hiram) and dropped a descriptor from 14 of 24 witness descriptions. Replaced with a compiler that keeps the witness's uncertainty.",
+          "evidence": ["**rewrites 32 words**", "**14 of 24**", "goatee→gate"],
+          "demo": "https://siddhantdamre.github.io/sketchAI/"
+        }
+      ]
+    },
+    {
+      "title": "Safety and privacy claims, tested rather than asserted",
+      "claims": [
+        {
+          "repo": "AI_scalable_data_privacy",
+          "name": "DP-SGD audit",
+          "finding": "An empirical privacy audit refutes a DP-SGD that claims ε = 2 but has a noise-units bug (true ε ≈ 62): it proves ε ≥ 2.91 from 1,000 training runs. The accountant matches Google's dp_accounting to 1e-12.",
+          "evidence": ["**62.1**", "2.91 > 2 → claim refuted", "matches Google's `dp_accounting` to 1e-12"]
+        },
+        {
+          "repo": "SAAMC",
+          "name": "SAAMC",
+          "finding": "A negative result on my own design: the affect-gated safety kernel leaves 85.5% of shifted-map episodes in lava versus 85.6% with no kernel. The same kernel always on cuts it to 11.1%.",
+          "evidence": ["**85.5%**", "**85.6%**", "**11.1%**"],
+          "demo": "https://siddhantdamre.github.io/SAAMC/"
+        },
+        {
+          "repo": "dhvanishield",
+          "name": "DhvaniShield",
+          "finding": "A scam guard with no \"safe\" verdict. On 29 real Indian investment-scam cases, a payee check at the first payment keeps 51–94% of the money versus 0.1% for a warning at the withdrawal-fee stage; it flags 0 of 4,827 real legitimate SMS.",
+          "evidence": ["29 reported Indian cases", "**0.1%**", "**0 of 4,827**"]
+        },
+        {
+          "repo": "GreenClause",
+          "name": "GreenClause",
+          "finding": "\"Cite a clause or stay silent\" failed on near-miss questions. A third verdict (PARTIAL) cut confident wrong answers on held-out questions from 12/25 to 1/25.",
+          "evidence": ["Confident wrong answers on the held-out questions fell from 12/25 to 1/25"]
+        },
+        {
+          "repo": "Kathakaar",
+          "name": "Kathakaar",
+          "finding": "A claim linter that is attacked by its own mutation benchmark: single-fact mutants caught went from 8/25 to 25/25, with the remaining weakness (paraphrase is held for review) stated.",
+          "evidence": ["**8/25 (32%)**", "**25/25 (100%)**", "light paraphrase is mostly held for review"],
+          "demo": "https://siddhantdamre.github.io/Kathakaar/linter.html"
+        }
+      ]
+    },
+    {
+      "title": "Applied ML on real data",
+      "claims": [
+        {
+          "repo": "Water.DRIE",
+          "name": "Water.DRIE",
+          "finding": "Reservoir dry-up probabilities on 12 California reservoirs, 2010–2026: Brier skill 0.49 at 30 days. Before Lake Oroville's 2021 powerplant shutdown, it warned 62 days ahead on the 90-day question.",
+          "evidence": ["(skill 0.49)", "4 June (62 days ahead)"],
+          "demo": "https://siddhantdamre.github.io/Water.DRIE/"
+        },
+        {
+          "repo": "clearWattson",
+          "name": "clearWattson",
+          "finding": "Water-quality alerts on a real German waterworks record (GECCO 2018): physical sensor checks cut false \"water\" alerts to 0.48 a week from 1.44 for a CANARY-style detector, with none during maintenance.",
+          "evidence": ["GECCO 2018", "**0.48**", "| 1.44 |"],
+          "demo": "https://siddhantdamre.github.io/clearWattson/"
+        },
+        {
+          "repo": "GSoC-2026-HumanAI-Healing-Stones",
+          "name": "Healing Stones",
+          "finding": "3D fragment registration benchmark: ICP never succeeds from 135° or more; point-pair features stay between 78% and 100% at every starting angle, for about 20× the time. Runs in the browser.",
+          "evidence": ["Point-pair features keep the success rate between 78% and 100% at every angle"],
+          "demo": "https://siddhantdamre.github.io/GSoC-2026-HumanAI-Healing-Stones/"
+        },
+        {
+          "repo": "accelerated_framework",
+          "name": "accelerated_framework",
+          "finding": "Replaced Grad-CAM (meaningless on a dense model) with an exact ReLU-region attribution, error 1.3e-14. Found the API's preprocessing dropped accuracy to 2 of 90 on dark-ink uploads.",
+          "evidence": ["measured error of 1.3e-14", "**2 / 90**"],
+          "demo": "https://siddhantdamre.github.io/accelerated_framework/"
+        }
+      ]
+    }
+  ]
+}

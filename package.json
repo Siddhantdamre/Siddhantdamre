@@ -1,0 +1,10 @@
+{
+  "name": "siddhantdamre-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/claims.mjs render",
+    "check": "node scripts/claims.mjs check --links",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
