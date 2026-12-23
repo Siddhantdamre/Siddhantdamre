@@ -8,6 +8,7 @@
 
 [![Portfolio Guide](https://img.shields.io/badge/Portfolio_Guide-start_here-0969DA?style=for-the-badge&logo=github)](https://github.com/Siddhantdamre/Siddhantdamre/blob/main/PORTFOLIO.md)
 [![Claims checked](https://github.com/Siddhantdamre/Siddhantdamre/actions/workflows/claims.yml/badge.svg)](https://github.com/Siddhantdamre/Siddhantdamre/actions/workflows/claims.yml)
+[![Every project verified daily](https://github.com/Siddhantdamre/Siddhantdamre/actions/workflows/verify.yml/badge.svg)](https://github.com/Siddhantdamre/Siddhantdamre/actions/workflows/verify.yml)
 [![Focus](https://img.shields.io/badge/Focus-AI%2FML_%2B_product_engineering-8250DF?style=for-the-badge)](https://github.com/Siddhantdamre?tab=repositories)
 
 </div>
@@ -16,7 +17,7 @@
 
 ## Results
 
-Each row is one finding from one repo. The number, its method and how to reproduce it are in that repo's README. Several are negative results about my own designs, reported as such.
+Each row is one finding from one repo. The number, its method and how to reproduce it are in that repo's README. Several are negative results about my own designs, reported as such. Every row is re-checked daily against its source: see [Live status](#live-status-every-project-re-checked-daily) and the [Prediction ledger](#prediction-ledger) below.
 
 <!-- results:begin (generated from claims.json by scripts/claims.mjs; do not edit by hand) -->
 
