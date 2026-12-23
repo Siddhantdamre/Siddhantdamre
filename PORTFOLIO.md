@@ -25,7 +25,7 @@ Each of these projects now has a clearer README surface and a project-specific d
 | [Cons.trukt](https://github.com/Siddhantdamre/Cons.trukt) | Construction AI, document intelligence, risk, and audit output. | [Roadmap](https://github.com/Siddhantdamre/Cons.trukt/blob/main/docs/DEMO_ROADMAP.md) |
 | [HumanAI Healing Stones](https://github.com/Siddhantdamre/GSoC-2026-HumanAI-Healing-Stones) | Point-cloud learning and 3D reconstruction. | [Roadmap](https://github.com/Siddhantdamre/GSoC-2026-HumanAI-Healing-Stones/blob/main/docs/DEMO_ROADMAP.md) |
 | [sonish-v2](https://github.com/Siddhantdamre/sonish-v2) | MERN full-stack commerce engineering. | [Roadmap](https://github.com/Siddhantdamre/sonish-v2/blob/main/docs/DEMO_ROADMAP.md) |
-| [Sid-s_terminal](https://github.com/Siddhantdamre/Sid-s_terminal) | Personal website and interactive portfolio navigation. | [Roadmap](https://github.com/Siddhantdamre/Sid-s_terminal/blob/main/docs/DEMO_ROADMAP.md) |
+| [Sid-s_terminal](https://github.com/Siddhantdamre/Sid-s_terminal) | Personal website and interactive portfolio navigation. | [README](https://github.com/Siddhantdamre/Sid-s_terminal#readme) |
 | [sketchAI](https://github.com/Siddhantdamre/sketchAI) | Witness descriptions compiled into sketch prompts that keep the uncertainty. | [Live demo](https://siddhantdamre.github.io/sketchAI/) |
 | [AppleO](https://github.com/Siddhantdamre/AppleO) | AI analytics dashboard and TypeScript product UI. | [Roadmap](https://github.com/Siddhantdamre/AppleO/blob/main/docs/DEMO_ROADMAP.md) |
 | [Net.AI](https://github.com/Siddhantdamre/Net.AI) | Network anomaly detection and cybersecurity ML pipeline. | [Roadmap](https://github.com/Siddhantdamre/Net.AI/blob/main/docs/DEMO_ROADMAP.md) |

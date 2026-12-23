@@ -8,33 +8,58 @@
           "repo": "When-the-Model-Says-Holup",
           "name": "Holup",
           "finding": "On a 40-task commit / abstain / escalate benchmark, the top model's 75% ties a rule that never looks at the evidence, and it picks the same action as that rule on all 40 tasks. Balanced accuracy exposes it.",
-          "evidence": ["75% accuracy without weighing any evidence", "the same action as that rule on all 40 tasks"],
+          "evidence": [
+            "75% accuracy without weighing any evidence",
+            "the same action as that rule on all 40 tasks"
+          ],
           "demo": "https://siddhantdamre.github.io/When-the-Model-Says-Holup/"
         },
         {
           "repo": "MetaCog-Triage",
           "name": "MetaCog-Triage",
           "finding": "A calibration report card separating \"never bluffs\" from \"is calibrated\". Qwen2.5-1.5B scores 35 points higher on standard tasks than on controls, so its accuracy leans on surface vocabulary.",
-          "evidence": ["| Qwen2.5-1.5B | 60% (53–67) | 54% | +35 pts |", "standard − control gap"]
+          "evidence": [
+            "| Qwen2.5-1.5B | 60% (53–67) | 54% | +35 pts |",
+            "standard − control gap"
+          ]
         },
         {
           "repo": "lunarland",
           "name": "lunarland",
           "finding": "All 10 DQN seeds print \"solved\"; only 6 of 10 saved checkpoints average 200 on fresh episodes, and 12.7% of episodes hover until timeout instead of landing.",
-          "evidence": ["10 / 10, at training episodes", "**6 / 10**", "**12.7%**"]
+          "evidence": [
+            "10 / 10, at training episodes",
+            "**6 / 10**",
+            "**12.7%**"
+          ]
         },
         {
           "repo": "Net.AI",
           "name": "Net.AI",
-          "finding": "The repo's own per-packet features catch 0% of port scans, exfiltration and DNS tunnels at 764 false alarms an hour. Per-host features with a per-feature tail detector catch 90–100%.",
-          "evidence": ["**0%** (0.27)", "**764**", "**90%** (0.94)"],
-          "demo": "https://siddhantdamre.github.io/Net.AI/"
+          "finding": "On real botnet traffic (CTU-13, held-out captures), three behavioural signs found 23 of 25 infected machines at about 4 false alarms a day. Six predictions were published before the second test; three were wrong, and the write-up says why.",
+          "evidence": [
+            "Three signs found 23 of 25 infected machines across both tests."
+          ],
+          "demo": "https://siddhantdamre.github.io/Net.AI/",
+          "live": [
+            {
+              "label": "second test: machines found by three signs (of 22)",
+              "url": "https://siddhantdamre.github.io/Net.AI/ctu13_second.json",
+              "expr": "Object.values(j.detectors['three signs'].budgets['5'].hours_to_alarm).flat().filter(v=>v!==null).length",
+              "expect": 21,
+              "tol": 0
+            }
+          ]
         },
         {
           "repo": "sketchAI",
           "name": "sketchAI",
           "finding": "The original spell-correction step rewrote 32 of 144 appearance words (goatee→gate, hijab→hiram) and dropped a descriptor from 14 of 24 witness descriptions. Replaced with a compiler that keeps the witness's uncertainty.",
-          "evidence": ["**rewrites 32 words**", "**14 of 24**", "goatee→gate"],
+          "evidence": [
+            "**rewrites 32 words**",
+            "**14 of 24**",
+            "goatee→gate"
+          ],
           "demo": "https://siddhantdamre.github.io/sketchAI/"
         }
       ]
@@ -46,32 +71,50 @@
           "repo": "AI_scalable_data_privacy",
           "name": "DP-SGD audit",
           "finding": "An empirical privacy audit refutes a DP-SGD that claims ε = 2 but has a noise-units bug (true ε ≈ 62): it proves ε ≥ 2.91 from 1,000 training runs. The accountant matches Google's dp_accounting to 1e-12.",
-          "evidence": ["**62.1**", "2.91 > 2 → claim refuted", "matches Google's `dp_accounting` to 1e-12"]
+          "evidence": [
+            "**62.1**",
+            "2.91 > 2 → claim refuted",
+            "matches Google's `dp_accounting` to 1e-12"
+          ]
         },
         {
           "repo": "SAAMC",
           "name": "SAAMC",
           "finding": "A negative result on my own design: the affect-gated safety kernel leaves 85.5% of shifted-map episodes in lava versus 85.6% with no kernel. The same kernel always on cuts it to 11.1%.",
-          "evidence": ["**85.5%**", "**85.6%**", "**11.1%**"],
+          "evidence": [
+            "**85.5%**",
+            "**85.6%**",
+            "**11.1%**"
+          ],
           "demo": "https://siddhantdamre.github.io/SAAMC/"
         },
         {
           "repo": "dhvanishield",
           "name": "DhvaniShield",
           "finding": "A scam guard with no \"safe\" verdict. On 29 real Indian investment-scam cases, a payee check at the first payment keeps 51–94% of the money versus 0.1% for a warning at the withdrawal-fee stage; it flags 0 of 4,827 real legitimate SMS.",
-          "evidence": ["29 reported Indian cases", "**0.1%**", "**0 of 4,827**"]
+          "evidence": [
+            "29 reported Indian cases",
+            "**0.1%**",
+            "**0 of 4,827**"
+          ]
         },
         {
           "repo": "GreenClause",
           "name": "GreenClause",
           "finding": "\"Cite a clause or stay silent\" failed on near-miss questions. A third verdict (PARTIAL) cut confident wrong answers on held-out questions from 12/25 to 1/25.",
-          "evidence": ["Confident wrong answers on the held-out questions fell from 12/25 to 1/25"]
+          "evidence": [
+            "Confident wrong answers on the held-out questions fell from 12/25 to 1/25"
+          ]
         },
         {
           "repo": "Kathakaar",
           "name": "Kathakaar",
           "finding": "A claim linter that is attacked by its own mutation benchmark: single-fact mutants caught went from 8/25 to 25/25, with the remaining weakness (paraphrase is held for review) stated.",
-          "evidence": ["**8/25 (32%)**", "**25/25 (100%)**", "light paraphrase is mostly held for review"],
+          "evidence": [
+            "**8/25 (32%)**",
+            "**25/25 (100%)**",
+            "light paraphrase is mostly held for review"
+          ],
           "demo": "https://siddhantdamre.github.io/Kathakaar/linter.html"
         }
       ]
@@ -80,31 +123,131 @@
       "title": "Applied ML on real data",
       "claims": [
         {
+          "repo": "Cons.trukt",
+          "name": "Cons.trukt",
+          "finding": "OSHA switched injury codes in 2024 and 113 of 116 shared event codes changed meaning. A browser autocoder trained on the new codes gets 79.5% on the newest 6 months of 107,683 real reports (a local 7B LLM: 42%), and auto-codes 53.5% of reports at 95.6% accuracy.",
+          "evidence": [
+            "113 of them mean",
+            "| **Logistic regression, OIICS 3 only** | **79.5%** | **53.5% (95.6%)** |",
+            "chose the right event group 42% of the time"
+          ],
+          "demo": "https://siddhantdamre.github.io/Cons.trukt/coder.html",
+          "live": [
+            {
+              "label": "event group accuracy, newest 6 months",
+              "url": "https://siddhantdamre.github.io/Cons.trukt/data/sir/autocode.json",
+              "expr": "j.tasks.event2.methods.logreg.accuracy",
+              "expect": 0.795,
+              "tol": 0.01
+            },
+            {
+              "label": "local 7B LLM on the same task",
+              "url": "https://siddhantdamre.github.io/Cons.trukt/data/sir/llm-baseline.json",
+              "expr": "j.llm_accuracy",
+              "expect": 0.42,
+              "tol": 0
+            }
+          ]
+        },
+        {
+          "repo": "AppleO",
+          "name": "AppleO",
+          "finding": "Pre-registered lab-to-field test: a PlantVillage leaf model scores 98.6% in the lab and 49.1% on 273 photos from real settings, calling 72 of 91 healthy leaves \"scab\". Corner pixels alone give 87% in the lab. Re-standardising on unlabelled field photos lifts it to 65.2% with zero labels.",
+          "evidence": [
+            "**72 of 91 healthy field leaves \"scab\"**",
+            "**87%** balanced accuracy",
+            "to **65.2%** (59–71) over all 273"
+          ],
+          "demo": "https://siddhantdamre.github.io/AppleO/field/",
+          "live": [
+            {
+              "label": "lab model on all field photos",
+              "url": "https://siddhantdamre.github.io/AppleO/field/results.json",
+              "expr": "j.exploratory.pv_model_on_all_plantdoc.acc",
+              "expect": 0.491,
+              "tol": 0.005
+            },
+            {
+              "label": "same model, re-standardised on unlabelled field photos",
+              "url": "https://siddhantdamre.github.io/AppleO/field/results.json",
+              "expr": "j.exploratory.pv_model_all_plantdoc_restandardised.acc",
+              "expect": 0.652,
+              "tol": 0.005
+            },
+            {
+              "label": "corner pixels only, lab photos (balanced)",
+              "url": "https://siddhantdamre.github.io/AppleO/field/results.json",
+              "expr": "j.shortcut.three_shared.balanced_acc",
+              "expect": 0.873,
+              "tol": 0.005
+            }
+          ]
+        },
+        {
+          "repo": "HealthCare",
+          "name": "HealthCare",
+          "finding": "Reads India's IDSP weekly outbreak PDFs automatically: 3,397 outbreaks from 80 reports. The public PDF appears a median 52 days after the week ends, one gap lasted 202 days, and 28 outbreaks carry a disease label their own lab result contradicts.",
+          "evidence": [
+            "**3,397 outbreaks from 80 weekly reports**",
+            "**52 days** (range 30 to 232)",
+            "**202 days**",
+            "| Disease label contradicted by the outbreak's own lab result | 28 "
+          ]
+        },
+        {
           "repo": "Water.DRIE",
           "name": "Water.DRIE",
-          "finding": "Reservoir dry-up probabilities on 12 California reservoirs, 2010–2026: Brier skill 0.49 at 30 days. Before Lake Oroville's 2021 powerplant shutdown, it warned 62 days ahead on the 90-day question.",
-          "evidence": ["(skill 0.49)", "4 June (62 days ahead)"],
-          "demo": "https://siddhantdamre.github.io/Water.DRIE/"
+          "finding": "Reservoir dry-up probabilities on 12 California reservoirs, tested on 2010–2026 with mountain snow surveys: Brier skill 0.50 at 30 days, beating boosted trees at 30 and 180 days. Before Lake Oroville's 2021 powerplant shutdown it warned 73 days ahead on the 90-day question. A planner turns the risk into the daily saving that prevents it.",
+          "evidence": [
+            "**0.0108** (skill 0.50)",
+            "| Water.DRIE with snow | 24 May (73 days ahead) |"
+          ],
+          "demo": "https://siddhantdamre.github.io/Water.DRIE/planner.html",
+          "live": [
+            {
+              "label": "30-day Brier score, 2010–2026",
+              "url": "https://siddhantdamre.github.io/Water.DRIE/results_reservoir.json",
+              "expr": "j.california.results['30d'].methods.water_drie.brier",
+              "expect": 0.0108,
+              "tol": 0
+            },
+            {
+              "label": "Oroville 2021: days of warning, 90-day question",
+              "url": "https://siddhantdamre.github.io/Water.DRIE/results_reservoir.json",
+              "expr": "j.oroville_2021.warning_lead_days.analog_with_snow_90d",
+              "expect": 73,
+              "tol": 0
+            }
+          ]
         },
         {
           "repo": "clearWattson",
           "name": "clearWattson",
           "finding": "Water-quality alerts on a real German waterworks record (GECCO 2018): physical sensor checks cut false \"water\" alerts to 0.48 a week from 1.44 for a CANARY-style detector, with none during maintenance.",
-          "evidence": ["GECCO 2018", "**0.48**", "| 1.44 |"],
+          "evidence": [
+            "GECCO 2018",
+            "**0.48**",
+            "| 1.44 |"
+          ],
           "demo": "https://siddhantdamre.github.io/clearWattson/"
         },
         {
           "repo": "GSoC-2026-HumanAI-Healing-Stones",
           "name": "Healing Stones",
           "finding": "3D fragment registration benchmark: ICP never succeeds from 135° or more; point-pair features stay between 78% and 100% at every starting angle, for about 20× the time. Runs in the browser.",
-          "evidence": ["Point-pair features keep the success rate between 78% and 100% at every angle"],
+          "evidence": [
+            "Point-pair features keep the success rate between 78% and 100% at every angle"
+          ],
           "demo": "https://siddhantdamre.github.io/GSoC-2026-HumanAI-Healing-Stones/"
         },
         {
           "repo": "accelerated_framework",
           "name": "accelerated_framework",
           "finding": "Replaced Grad-CAM (meaningless on a dense model) with an exact ReLU-region attribution, error 1.3e-14. Found the API's preprocessing dropped accuracy to 2 of 90 on dark-ink uploads.",
-          "evidence": ["measured error of 1.3e-14", "**2 / 90**"],
+          "evidence": [
+            "measured error of 1.3e-14",
+            "**2 / 90**"
+          ],
           "demo": "https://siddhantdamre.github.io/accelerated_framework/"
         }
       ]

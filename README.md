@@ -27,7 +27,7 @@ Each row is one finding from one repo. The number, its method and how to reprodu
 | [Holup](https://github.com/Siddhantdamre/When-the-Model-Says-Holup) | On a 40-task commit / abstain / escalate benchmark, the top model's 75% ties a rule that never looks at the evidence, and it picks the same action as that rule on all 40 tasks. Balanced accuracy exposes it. | [demo](https://siddhantdamre.github.io/When-the-Model-Says-Holup/) |
 | [MetaCog-Triage](https://github.com/Siddhantdamre/MetaCog-Triage) | A calibration report card separating "never bluffs" from "is calibrated". Qwen2.5-1.5B scores 35 points higher on standard tasks than on controls, so its accuracy leans on surface vocabulary. | [repo](https://github.com/Siddhantdamre/MetaCog-Triage) |
 | [lunarland](https://github.com/Siddhantdamre/lunarland) | All 10 DQN seeds print "solved"; only 6 of 10 saved checkpoints average 200 on fresh episodes, and 12.7% of episodes hover until timeout instead of landing. | [repo](https://github.com/Siddhantdamre/lunarland) |
-| [Net.AI](https://github.com/Siddhantdamre/Net.AI) | The repo's own per-packet features catch 0% of port scans, exfiltration and DNS tunnels at 764 false alarms an hour. Per-host features with a per-feature tail detector catch 90–100%. | [demo](https://siddhantdamre.github.io/Net.AI/) |
+| [Net.AI](https://github.com/Siddhantdamre/Net.AI) | On real botnet traffic (CTU-13, held-out captures), three behavioural signs found 23 of 25 infected machines at about 4 false alarms a day. Six predictions were published before the second test; three were wrong, and the write-up says why. | [demo](https://siddhantdamre.github.io/Net.AI/) |
 | [sketchAI](https://github.com/Siddhantdamre/sketchAI) | The original spell-correction step rewrote 32 of 144 appearance words (goatee→gate, hijab→hiram) and dropped a descriptor from 14 of 24 witness descriptions. Replaced with a compiler that keeps the witness's uncertainty. | [demo](https://siddhantdamre.github.io/sketchAI/) |
 
 ### Safety and privacy claims, tested rather than asserted
@@ -44,12 +44,78 @@ Each row is one finding from one repo. The number, its method and how to reprodu
 
 | Project | Finding | Try it |
 | --- | --- | --- |
-| [Water.DRIE](https://github.com/Siddhantdamre/Water.DRIE) | Reservoir dry-up probabilities on 12 California reservoirs, 2010–2026: Brier skill 0.49 at 30 days. Before Lake Oroville's 2021 powerplant shutdown, it warned 62 days ahead on the 90-day question. | [demo](https://siddhantdamre.github.io/Water.DRIE/) |
+| [Cons.trukt](https://github.com/Siddhantdamre/Cons.trukt) | OSHA switched injury codes in 2024 and 113 of 116 shared event codes changed meaning. A browser autocoder trained on the new codes gets 79.5% on the newest 6 months of 107,683 real reports (a local 7B LLM: 42%), and auto-codes 53.5% of reports at 95.6% accuracy. | [demo](https://siddhantdamre.github.io/Cons.trukt/coder.html) |
+| [AppleO](https://github.com/Siddhantdamre/AppleO) | Pre-registered lab-to-field test: a PlantVillage leaf model scores 98.6% in the lab and 49.1% on 273 photos from real settings, calling 72 of 91 healthy leaves "scab". Corner pixels alone give 87% in the lab. Re-standardising on unlabelled field photos lifts it to 65.2% with zero labels. | [demo](https://siddhantdamre.github.io/AppleO/field/) |
+| [HealthCare](https://github.com/Siddhantdamre/HealthCare) | Reads India's IDSP weekly outbreak PDFs automatically: 3,397 outbreaks from 80 reports. The public PDF appears a median 52 days after the week ends, one gap lasted 202 days, and 28 outbreaks carry a disease label their own lab result contradicts. | [repo](https://github.com/Siddhantdamre/HealthCare) |
+| [Water.DRIE](https://github.com/Siddhantdamre/Water.DRIE) | Reservoir dry-up probabilities on 12 California reservoirs, tested on 2010–2026 with mountain snow surveys: Brier skill 0.50 at 30 days, beating boosted trees at 30 and 180 days. Before Lake Oroville's 2021 powerplant shutdown it warned 73 days ahead on the 90-day question. A planner turns the risk into the daily saving that prevents it. | [demo](https://siddhantdamre.github.io/Water.DRIE/planner.html) |
 | [clearWattson](https://github.com/Siddhantdamre/clearWattson) | Water-quality alerts on a real German waterworks record (GECCO 2018): physical sensor checks cut false "water" alerts to 0.48 a week from 1.44 for a CANARY-style detector, with none during maintenance. | [demo](https://siddhantdamre.github.io/clearWattson/) |
 | [Healing Stones](https://github.com/Siddhantdamre/GSoC-2026-HumanAI-Healing-Stones) | 3D fragment registration benchmark: ICP never succeeds from 135° or more; point-pair features stay between 78% and 100% at every starting angle, for about 20× the time. Runs in the browser. | [demo](https://siddhantdamre.github.io/GSoC-2026-HumanAI-Healing-Stones/) |
 | [accelerated_framework](https://github.com/Siddhantdamre/accelerated_framework) | Replaced Grad-CAM (meaningless on a dense model) with an exact ReLU-region attribution, error 1.3e-14. Found the API's preprocessing dropped accuracy to 2 of 90 on dark-ink uploads. | [demo](https://siddhantdamre.github.io/accelerated_framework/) |
 
 <!-- results:end -->
+
+## Live status: every project re-checked daily
+
+A robot re-runs these checks every morning and commits the result here. If a demo breaks, a test fails or a published number drifts from what this page says, the row turns red.
+
+<!-- status:begin (generated by scripts/verify.mjs; do not edit by hand) -->
+
+Checked automatically on **2026-12-23** by [`scripts/verify.mjs`](scripts/verify.mjs): for every project, the quoted numbers are still in its README, the demo loads, CI on main is green, and the numbers in the data files its demo publishes still match. 17 of 17 projects pass every check.
+
+| Project | README evidence | Demo | CI on main | Published numbers re-checked |
+| --- | :-: | :-: | --- | --- |
+| [Holup](https://github.com/Siddhantdamre/When-the-Model-Says-Holup) | ✅ | ✅ | ✅ 2 workflows passing | ➖ |
+| [MetaCog-Triage](https://github.com/Siddhantdamre/MetaCog-Triage) | ✅ | ➖ | ✅ 1 workflow passing | ➖ |
+| [lunarland](https://github.com/Siddhantdamre/lunarland) | ✅ | ➖ | ✅ 1 workflow passing | ➖ |
+| [Net.AI](https://github.com/Siddhantdamre/Net.AI) | ✅ | ✅ | ✅ 2 workflows passing | ✅ second test: machines found by three signs (of 22): 21 |
+| [sketchAI](https://github.com/Siddhantdamre/sketchAI) | ✅ | ✅ | ✅ 3 workflows passing | ➖ |
+| [DP-SGD audit](https://github.com/Siddhantdamre/AI_scalable_data_privacy) | ✅ | ➖ | ➖ API 403 | ➖ |
+| [SAAMC](https://github.com/Siddhantdamre/SAAMC) | ✅ | ✅ | ➖ API 403 | ➖ |
+| [DhvaniShield](https://github.com/Siddhantdamre/dhvanishield) | ✅ | ➖ | ➖ API 403 | ➖ |
+| [GreenClause](https://github.com/Siddhantdamre/GreenClause) | ✅ | ➖ | ➖ API 403 | ➖ |
+| [Kathakaar](https://github.com/Siddhantdamre/Kathakaar) | ✅ | ✅ | ➖ API 403 | ➖ |
+| [Cons.trukt](https://github.com/Siddhantdamre/Cons.trukt) | ✅ | ✅ | ➖ API 403 | ✅ event group accuracy, newest 6 months: 0.795<br>✅ local 7B LLM on the same task: 0.42 |
+| [AppleO](https://github.com/Siddhantdamre/AppleO) | ✅ | ✅ | ➖ API 403 | ✅ lab model on all field photos: 0.491<br>✅ same model, re-standardised on unlabelled field photos: 0.652<br>✅ corner pixels only, lab photos (balanced): 0.873 |
+| [HealthCare](https://github.com/Siddhantdamre/HealthCare) | ✅ | ➖ | ➖ API 403 | ➖ |
+| [Water.DRIE](https://github.com/Siddhantdamre/Water.DRIE) | ✅ | ✅ | ➖ API 403 | ✅ 30-day Brier score, 2010–2026: 0.011<br>✅ Oroville 2021: days of warning, 90-day question: 73 |
+| [clearWattson](https://github.com/Siddhantdamre/clearWattson) | ✅ | ✅ | ➖ API 403 | ➖ |
+| [Healing Stones](https://github.com/Siddhantdamre/GSoC-2026-HumanAI-Healing-Stones) | ✅ | ✅ | ➖ API 403 | ➖ |
+| [accelerated_framework](https://github.com/Siddhantdamre/accelerated_framework) | ✅ | ✅ | ➖ API 403 | ➖ |
+
+<!-- status:end -->
+
+## Prediction ledger
+
+Before some tests I published what I expected to happen. This is every such prediction, right or wrong.
+
+<!-- ledger:begin (generated by scripts/verify.mjs; do not edit by hand) -->
+
+8 of 11 predictions right across 2 pre-registered tests. Where I stated a confidence (6 predictions), my average confidence was 64% and 50% came true: Brier score 0.250, lower is better: no better than saying 50% every time. I was overconfident, and the write-ups say where.
+
+**[AppleO](https://github.com/Siddhantdamre/AppleO/blob/main/field/PREREGISTRATION.md): Lab-to-field leaf disease (PlantVillage → PlantDoc).** Predictions committed in `025cd888` before the result. 
+
+| Prediction | Confidence | Outcome | |
+| --- | :-: | --- | :-: |
+| Lab model on held-out lab photos: at least 97% | – | 98.6% | right |
+| Lab model on PlantDoc test photos: 40% to 60% | – | 48.3% | right |
+| Field-only model on PlantDoc test: 65% to 80% | – | 69.0% | right |
+| Adding lab photos to field photos: 0 to 5 points better | – | +3.4 points | right |
+| Familiarity score separates lab from field photos, AUROC above 0.95 | – | 0.978 | right |
+
+_A browser/Node preprocessing bug was found and fixed after the first run; the deviation and first-run numbers are recorded in the same file._
+
+**[Net.AI](https://github.com/Siddhantdamre/Net.AI/blob/main/docs/SECOND_TEST.md): Botnet detection, second CTU-13 test (4 unseen captures).** Predictions committed in `70bbcce` before the result. 
+
+| Prediction | Confidence | Outcome | |
+| --- | :-: | --- | :-: |
+| Simple rules finds more infected machines than three signs | 65% | 11 vs 21 | **wrong** |
+| Three signs finds at least 8 of 10 bots in scenario 9 | 75% | 10 | right |
+| Three signs finds at most 3 of 10 bots in scenario 10 | 65% | 10 | **wrong** |
+| No predicted detector finds the scenario 3 machine | 55% | none did | right |
+| Three signs names 3 to 9 clean machines a day | 70% | 3.2 | right |
+| Grouping alarms cuts clean cases by at least 25% | 55% | no reduction | **wrong** |
+
+<!-- ledger:end -->
 
 <sub>**How this table stays true.** It is generated from [`claims.json`](claims.json). For every row, that file lists strings that must appear verbatim in the source repo's README on `main`. A [scheduled workflow](.github/workflows/claims.yml) fetches those READMEs and fails if any number on this page no longer matches the repo it came from, or if a link here is dead.</sub>
 

@@ -1,0 +1,94 @@
+{
+  "_doc": "Every prediction I published before seeing the result, with the outcome. `node scripts/verify.mjs` checks that each source file still says what is quoted here.",
+  "tests": [
+    {
+      "repo": "AppleO",
+      "test": "Lab-to-field leaf disease (PlantVillage → PlantDoc)",
+      "source": "field/PREREGISTRATION.md",
+      "committed": "025cd888",
+      "evidence": [
+        "Predictions (accuracy on the 3 shared classes"
+      ],
+      "predictions": [
+        {
+          "claim": "Lab model on held-out lab photos: at least 97%",
+          "confidence": null,
+          "outcome": "98.6%",
+          "right": true
+        },
+        {
+          "claim": "Lab model on PlantDoc test photos: 40% to 60%",
+          "confidence": null,
+          "outcome": "48.3%",
+          "right": true
+        },
+        {
+          "claim": "Field-only model on PlantDoc test: 65% to 80%",
+          "confidence": null,
+          "outcome": "69.0%",
+          "right": true
+        },
+        {
+          "claim": "Adding lab photos to field photos: 0 to 5 points better",
+          "confidence": null,
+          "outcome": "+3.4 points",
+          "right": true
+        },
+        {
+          "claim": "Familiarity score separates lab from field photos, AUROC above 0.95",
+          "confidence": null,
+          "outcome": "0.978",
+          "right": true
+        }
+      ],
+      "note": "A browser/Node preprocessing bug was found and fixed after the first run; the deviation and first-run numbers are recorded in the same file."
+    },
+    {
+      "repo": "Net.AI",
+      "test": "Botnet detection, second CTU-13 test (4 unseen captures)",
+      "source": "docs/SECOND_TEST.md",
+      "committed": "70bbcce",
+      "evidence": [
+        "Three right and three wrong."
+      ],
+      "predictions": [
+        {
+          "claim": "Simple rules finds more infected machines than three signs",
+          "confidence": 0.65,
+          "outcome": "11 vs 21",
+          "right": false
+        },
+        {
+          "claim": "Three signs finds at least 8 of 10 bots in scenario 9",
+          "confidence": 0.75,
+          "outcome": "10",
+          "right": true
+        },
+        {
+          "claim": "Three signs finds at most 3 of 10 bots in scenario 10",
+          "confidence": 0.65,
+          "outcome": "10",
+          "right": false
+        },
+        {
+          "claim": "No predicted detector finds the scenario 3 machine",
+          "confidence": 0.55,
+          "outcome": "none did",
+          "right": true
+        },
+        {
+          "claim": "Three signs names 3 to 9 clean machines a day",
+          "confidence": 0.7,
+          "outcome": "3.2",
+          "right": true
+        },
+        {
+          "claim": "Grouping alarms cuts clean cases by at least 25%",
+          "confidence": 0.55,
+          "outcome": "no reduction",
+          "right": false
+        }
+      ]
+    }
+  ]
+}

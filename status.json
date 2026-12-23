@@ -1,0 +1,353 @@
+{
+ "checked": "2026-12-23",
+ "ledger": {
+  "n": 11,
+  "right": 8,
+  "withConf": 6,
+  "brier": 0.2504166666666667,
+  "meanConf": 0.6416666666666666,
+  "hitConf": 0.5
+ },
+ "results": [
+  {
+   "repo": "When-the-Model-Says-Holup",
+   "name": "Holup",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": true,
+    "text": "2 workflows passing"
+   },
+   "live": []
+  },
+  {
+   "repo": "MetaCog-Triage",
+   "name": "MetaCog-Triage",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": null,
+   "ci": {
+    "ok": true,
+    "text": "1 workflow passing"
+   },
+   "live": []
+  },
+  {
+   "repo": "lunarland",
+   "name": "lunarland",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": null,
+   "ci": {
+    "ok": true,
+    "text": "1 workflow passing"
+   },
+   "live": []
+  },
+  {
+   "repo": "Net.AI",
+   "name": "Net.AI",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": true,
+    "text": "2 workflows passing"
+   },
+   "live": [
+    {
+     "label": "second test: machines found by three signs (of 22)",
+     "expect": 21,
+     "value": 21,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "repo": "sketchAI",
+   "name": "sketchAI",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": true,
+    "text": "3 workflows passing"
+   },
+   "live": []
+  },
+  {
+   "repo": "AI_scalable_data_privacy",
+   "name": "DP-SGD audit",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": null,
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  },
+  {
+   "repo": "SAAMC",
+   "name": "SAAMC",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  },
+  {
+   "repo": "dhvanishield",
+   "name": "DhvaniShield",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": null,
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  },
+  {
+   "repo": "GreenClause",
+   "name": "GreenClause",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": null,
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  },
+  {
+   "repo": "Kathakaar",
+   "name": "Kathakaar",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  },
+  {
+   "repo": "Cons.trukt",
+   "name": "Cons.trukt",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": [
+    {
+     "label": "event group accuracy, newest 6 months",
+     "expect": 0.795,
+     "value": 0.795,
+     "ok": true
+    },
+    {
+     "label": "local 7B LLM on the same task",
+     "expect": 0.42,
+     "value": 0.42,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "repo": "AppleO",
+   "name": "AppleO",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": [
+    {
+     "label": "lab model on all field photos",
+     "expect": 0.491,
+     "value": 0.491,
+     "ok": true
+    },
+    {
+     "label": "same model, re-standardised on unlabelled field photos",
+     "expect": 0.652,
+     "value": 0.652,
+     "ok": true
+    },
+    {
+     "label": "corner pixels only, lab photos (balanced)",
+     "expect": 0.873,
+     "value": 0.873,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "repo": "HealthCare",
+   "name": "HealthCare",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": null,
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  },
+  {
+   "repo": "Water.DRIE",
+   "name": "Water.DRIE",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": [
+    {
+     "label": "30-day Brier score, 2010–2026",
+     "expect": 0.0108,
+     "value": 0.0108,
+     "ok": true
+    },
+    {
+     "label": "Oroville 2021: days of warning, 90-day question",
+     "expect": 73,
+     "value": 73,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "repo": "clearWattson",
+   "name": "clearWattson",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  },
+  {
+   "repo": "GSoC-2026-HumanAI-Healing-Stones",
+   "name": "Healing Stones",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  },
+  {
+   "repo": "accelerated_framework",
+   "name": "accelerated_framework",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": null,
+    "text": "API 403"
+   },
+   "live": []
+  }
+ ]
+}
