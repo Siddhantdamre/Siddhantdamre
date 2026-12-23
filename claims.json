@@ -7,20 +7,25 @@
         {
           "repo": "When-the-Model-Says-Holup",
           "name": "Holup",
-          "finding": "On a 40-task commit / abstain / escalate benchmark, the top model's 75% ties a rule that never looks at the evidence, and it picks the same action as that rule on all 40 tasks. Balanced accuracy exposes it.",
+          "finding": "On a 40-task commit / abstain / escalate benchmark, the best of four small models scores 75%, the same as a rule that never weighs the evidence. A 7B model does use ABSTAIN correctly: 38 of 40, and 39 of 40 after I removed prompt labels that gave the answer away.",
           "evidence": [
             "75% accuracy without weighing any evidence",
-            "the same action as that rule on all 40 tasks"
+            "the same action as that rule on all 40 tasks",
+            "gets 38 of 40 tasks right",
+            "| blind | `qwen2.5:7b` | 98% |"
           ],
           "demo": "https://siddhantdamre.github.io/When-the-Model-Says-Holup/"
         },
         {
           "repo": "MetaCog-Triage",
           "name": "MetaCog-Triage",
-          "finding": "A calibration report card separating \"never bluffs\" from \"is calibrated\". Qwen2.5-1.5B scores 35 points higher on standard tasks than on controls, so its accuracy leans on surface vocabulary.",
+          "finding": "Tests whether a model knows when to act, wait or ask for help. Qwen2.5 7B scores 97% on version 2, but on version 3, which removes the shortcuts, it is at chance (26% and 34%, chance 33%) and never asks for help.",
           "evidence": [
             "| Qwen2.5-1.5B | 60% (53–67) | 54% | +35 pts |",
-            "standard − control gap"
+            "standard − control gap",
+            "| qwen2.5:7b | direct | 23/90, 26% (18%-35%) | 0/30 |",
+            "| qwen2.5:7b | listed | 31/90, 34% (25%-45%) | 0/30 |",
+            "| **7B** | **97.0%** |"
           ]
         },
         {
