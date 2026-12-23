@@ -69,12 +69,12 @@
       "claims": [
         {
           "repo": "AI_scalable_data_privacy",
-          "name": "DP-SGD audit",
-          "finding": "An empirical privacy audit refutes a DP-SGD that claims ε = 2 but has a noise-units bug (true ε ≈ 62): it proves ε ≥ 2.91 from 1,000 training runs. The accountant matches Google's dp_accounting to 1e-12.",
+          "name": "Leakcheck",
+          "finding": "Correct private-training code can still break its promise: on real hospital data, a model claiming ε = 2 per visit gives a patient with 10 visits a true ε of 25.1. An attack on real Opacus training disproved 5 of 10 setups that all claimed ε = 2, and direct checks flagged 2 more.",
           "evidence": [
-            "**62.1**",
-            "2.91 > 2 → claim refuted",
-            "matches Google's `dp_accounting` to 1e-12"
+            "| 10 | 25.1 | 139 |",
+            "| Correct, 10 visits | 4.7 | **broken** | only the attack |",
+            "| Wrong batch size in the privacy sum | 1.1 | not disproved | records used more often than claimed |"
           ]
         },
         {
