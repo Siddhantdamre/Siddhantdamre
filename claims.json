@@ -130,7 +130,8 @@
           "finding": "\"Cite a clause or stay silent\" failed on near-miss questions. A third verdict (PARTIAL) cut confident wrong answers on held-out questions from 12/25 to 1/25.",
           "evidence": [
             "Confident wrong answers on the held-out questions fell from 12/25 to 1/25"
-          ]
+          ],
+          "demo": "https://siddhantdamre.github.io/GreenClause/"
         },
         {
           "repo": "Kathakaar",
