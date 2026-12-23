@@ -75,7 +75,7 @@ Checked automatically on **2026-12-23** by [`scripts/verify.mjs`](scripts/verify
 | [Leakcheck](https://github.com/Siddhantdamre/AI_scalable_data_privacy) | ✅ | ✅ | ✅ 2 workflows passing | ➖ |
 | [SAAMC](https://github.com/Siddhantdamre/SAAMC) | ✅ | ✅ | ✅ 2 workflows passing | ➖ |
 | [DhvaniShield](https://github.com/Siddhantdamre/dhvanishield) | ✅ | ➖ | ✅ 1 workflow passing | ➖ |
-| [GreenClause](https://github.com/Siddhantdamre/GreenClause) | ✅ | ➖ | ✅ 1 workflow passing | ➖ |
+| [GreenClause](https://github.com/Siddhantdamre/GreenClause) | ✅ | ✅ | ✅ 2 workflows passing | ➖ |
 | [Kathakaar](https://github.com/Siddhantdamre/Kathakaar) | ✅ | ✅ | ✅ 2 workflows passing | ➖ |
 | [Cons.trukt](https://github.com/Siddhantdamre/Cons.trukt) | ✅ | ✅ | ✅ 2 workflows passing | ✅ event group accuracy, newest 6 months: 0.795<br>✅ local 7B LLM on the same task: 0.42 |
 | [AppleO](https://github.com/Siddhantdamre/AppleO) | ✅ | ✅ | ✅ 3 workflows passing | ✅ lab model on all field photos: 0.491<br>✅ same model, re-standardised on unlabelled field photos: 0.652<br>✅ corner pixels only, lab photos (balanced): 0.873 |

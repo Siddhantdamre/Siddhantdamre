@@ -184,10 +184,13 @@
     "ok": true,
     "missing": []
    },
-   "demo": null,
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
    "ci": {
     "ok": true,
-    "text": "1 workflow passing"
+    "text": "2 workflows passing"
    },
    "live": []
   },
