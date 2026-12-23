@@ -166,7 +166,7 @@
   {
    "repo": "Kathakaar",
    "name": "Kathakaar",
-   "ok": false,
+   "ok": true,
    "evidence": {
     "ok": true,
     "missing": []
@@ -176,8 +176,8 @@
     "status": 200
    },
    "ci": {
-    "ok": false,
-    "text": "failing: CI"
+    "ok": true,
+    "text": "2 workflows passing"
    },
    "live": []
   },
