@@ -70,9 +70,11 @@
         {
           "repo": "AI_scalable_data_privacy",
           "name": "Leakcheck",
-          "finding": "Correct private-training code can still break its promise: on real hospital data, a model claiming ε = 2 per visit gives a patient with 10 visits a true ε of 25.1. An attack on real Opacus training disproved 5 of 10 setups that all claimed ε = 2, and direct checks flagged 2 more.",
+          "finding": "Private training that promises ε = 2 per visit gives a patient with 10 visits a true ε of 25.1, and an attack proves the promise broken. The fix in this repo keeps every visit and gives every patient the promised ε. It beat deleting visits in all 20 settings tested, by 0.009 to 0.106 AUC. Paper, code and an Opacus example included.",
           "evidence": [
             "| 10 | 25.1 | 139 |",
+            "| Blocks | 2.0 | 0.8, not disproved | 0.659 |",
+            "blocks were better in all 20 settings tested, by 0.009 to 0.106 AUC",
             "| Correct, 10 visits | 4.7 | **broken** | only the attack |",
             "| Wrong batch size in the privacy sum | 1.1 | not disproved | records used more often than claimed |"
           ]
