@@ -102,7 +102,7 @@
   },
   {
    "repo": "AI_scalable_data_privacy",
-   "name": "DP-SGD audit",
+   "name": "Leakcheck",
    "ok": true,
    "evidence": {
     "ok": true,
@@ -252,15 +252,15 @@
   {
    "repo": "HealthCare",
    "name": "HealthCare",
-   "ok": true,
+   "ok": false,
    "evidence": {
     "ok": true,
     "missing": []
    },
    "demo": null,
    "ci": {
-    "ok": true,
-    "text": "1 workflow passing"
+    "ok": false,
+    "text": "failing: outbreak-feed"
    },
    "live": []
   },
