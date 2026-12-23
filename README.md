@@ -70,7 +70,7 @@ Checked automatically on **2026-12-23** by [`scripts/verify.mjs`](scripts/verify
 | [lunarland](https://github.com/Siddhantdamre/lunarland) | ✅ | ➖ | ✅ 1 workflow passing | ➖ |
 | [Net.AI](https://github.com/Siddhantdamre/Net.AI) | ✅ | ✅ | ✅ 2 workflows passing | ✅ second test: machines found by three signs (of 22): 21 |
 | [sketchAI](https://github.com/Siddhantdamre/sketchAI) | ✅ | ✅ | ✅ 3 workflows passing | ➖ |
-| [Leakcheck](https://github.com/Siddhantdamre/AI_scalable_data_privacy) | ✅ | ➖ | ✅ passing (1 running) | ➖ |
+| [Leakcheck](https://github.com/Siddhantdamre/AI_scalable_data_privacy) | ✅ | ✅ | ✅ passing (1 running) | ➖ |
 | [SAAMC](https://github.com/Siddhantdamre/SAAMC) | ✅ | ✅ | ✅ 2 workflows passing | ➖ |
 | [DhvaniShield](https://github.com/Siddhantdamre/dhvanishield) | ✅ | ➖ | ✅ 1 workflow passing | ➖ |
 | [GreenClause](https://github.com/Siddhantdamre/GreenClause) | ✅ | ➖ | ✅ 1 workflow passing | ➖ |
