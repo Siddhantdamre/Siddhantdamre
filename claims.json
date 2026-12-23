@@ -77,7 +77,8 @@
             "blocks were better in all 20 settings tested, by 0.009 to 0.106 AUC",
             "| Correct, 10 visits | 4.7 | **broken** | only the attack |",
             "| Wrong batch size in the privacy sum | 1.1 | not disproved | records used more often than claimed |"
-          ]
+          ],
+          "demo": "https://siddhantdamre.github.io/AI_scalable_data_privacy/"
         },
         {
           "repo": "SAAMC",
