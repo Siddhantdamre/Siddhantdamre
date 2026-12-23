@@ -101,6 +101,31 @@
    "live": []
   },
   {
+   "repo": "threat_dat",
+   "name": "threat_dat",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "missing": []
+   },
+   "demo": {
+    "ok": true,
+    "status": 200
+   },
+   "ci": {
+    "ok": true,
+    "text": "4 workflows passing"
+   },
+   "live": [
+    {
+     "label": "unseen attack family: random forest median recall (%)",
+     "expect": 2.4,
+     "value": 2.4,
+     "ok": true
+    }
+   ]
+  },
+  {
    "repo": "AI_scalable_data_privacy",
    "name": "Leakcheck",
    "ok": true,
