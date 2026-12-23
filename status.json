@@ -114,7 +114,7 @@
    },
    "ci": {
     "ok": true,
-    "text": "passing (1 running)"
+    "text": "2 workflows passing"
    },
    "live": []
   },
@@ -255,15 +255,15 @@
   {
    "repo": "HealthCare",
    "name": "HealthCare",
-   "ok": false,
+   "ok": true,
    "evidence": {
     "ok": true,
     "missing": []
    },
    "demo": null,
    "ci": {
-    "ok": false,
-    "text": "failing: outbreak-feed"
+    "ok": true,
+    "text": "2 workflows passing"
    },
    "live": []
   },
