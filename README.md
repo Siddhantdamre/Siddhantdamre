@@ -30,6 +30,7 @@ Each row is one finding from one repo. The number, its method and how to reprodu
 | [lunarland](https://github.com/Siddhantdamre/lunarland) | All 10 DQN seeds print "solved"; only 6 of 10 saved checkpoints average 200 on fresh episodes, and 12.7% of episodes hover until timeout instead of landing. | [repo](https://github.com/Siddhantdamre/lunarland) |
 | [Net.AI](https://github.com/Siddhantdamre/Net.AI) | On real botnet traffic (CTU-13, held-out captures), three behavioural signs found 23 of 25 infected machines at about 4 false alarms a day. Six predictions were published before the second test; three were wrong, and the write-up says why. | [demo](https://siddhantdamre.github.io/Net.AI/) |
 | [sketchAI](https://github.com/Siddhantdamre/sketchAI) | The original spell-correction step rewrote 32 of 144 appearance words (goatee→gate, hijab→hiram) and dropped a descriptor from 14 of 24 witness descriptions. Replaced with a compiler that keeps the witness's uncertainty. | [demo](https://siddhantdamre.github.io/sketchAI/) |
+| [threat_dat](https://github.com/Siddhantdamre/threat_dat) | On real CSE-CIC-IDS2018 traffic, a random forest that catches 99.6-100% of five attack families on the usual shuffled split catches a median 2.4% of a family it has not seen. Seven predictions were published first; three held. It also found 7 of 8 published day files cut off at Excel's row limit. | [demo](https://siddhantdamre.github.io/threat_dat/) |
 
 ### Safety and privacy claims, tested rather than asserted
 

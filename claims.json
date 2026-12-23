@@ -66,6 +66,24 @@
             "goatee→gate"
           ],
           "demo": "https://siddhantdamre.github.io/sketchAI/"
+        },
+        {
+          "repo": "threat_dat",
+          "name": "threat_dat",
+          "finding": "On real CSE-CIC-IDS2018 traffic, a random forest that catches 99.6-100% of five attack families on the usual shuffled split catches a median 2.4% of a family it has not seen. Seven predictions were published first; three held. It also found 7 of 8 published day files cut off at Excel's row limit.",
+          "evidence": [
+            "and it catches a **median of 2.4%** at the same 1% false-alarm budget"
+          ],
+          "demo": "https://siddhantdamre.github.io/threat_dat/",
+          "live": [
+            {
+              "label": "unseen attack family: random forest median recall (%)",
+              "url": "https://raw.githubusercontent.com/Siddhantdamre/threat_dat/main/docs/cross_day/results.json",
+              "expr": "(()=>{const u=j.E2.filter(x=>x.kind==='unseen').map(x=>x.random_forest.recall).sort((a,b)=>a-b);return Math.round(1000*(u[3]+u[4])/2)/10})()",
+              "expect": 2.4,
+              "tol": 0.05
+            }
+          ]
         }
       ]
     },
