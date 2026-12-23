@@ -111,7 +111,7 @@
    "demo": null,
    "ci": {
     "ok": true,
-    "text": "1 workflow passing"
+    "text": "passing (1 running)"
    },
    "live": []
   },
