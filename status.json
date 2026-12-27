@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "ledger": {
   "n": 11,
   "right": 8,
@@ -164,15 +164,15 @@
   {
    "repo": "dhvanishield",
    "name": "DhvaniShield",
-   "ok": true,
+   "ok": false,
    "evidence": {
     "ok": true,
     "missing": []
    },
    "demo": null,
    "ci": {
-    "ok": true,
-    "text": "1 workflow passing"
+    "ok": false,
+    "text": "failing: CI"
    },
    "live": []
   },
